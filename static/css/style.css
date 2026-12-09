@@ -1,0 +1,723 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --purple: #7041c7;
+    --deep-purple: #32165f;
+    --lavender: #eee7ff;
+    --light-lavender: #f8f5ff;
+    --text: #261b38;
+    --muted: #81758f;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--light-lavender);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    width: min(1180px, 92%);
+    min-height: 76px;
+    margin: 22px auto;
+    padding: 12px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #eee7f8;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(61, 34, 95, 0.07);
+    position: relative;
+    z-index: 5;
+}
+
+.logo {
+    font-family: 'Outfit', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: var(--deep-purple);
+}
+
+.logo span {
+    color: #a17be8;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: #756a82;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--purple);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.search-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 13px;
+    background: var(--lavender);
+    color: var(--deep-purple);
+    font-size: 27px;
+}
+
+.login-btn {
+    padding: 12px 22px;
+    background: var(--deep-purple);
+    color: white;
+    border-radius: 13px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.login-btn:hover {
+    background: var(--purple);
+}
+
+/* HERO */
+
+.hero {
+    width: min(1180px, 92%);
+    min-height: 480px;
+    margin: 30px auto 48px;
+    padding: 55px 65px;
+    border-radius: 35px;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(188, 159, 255, 0.55), transparent 30%),
+        linear-gradient(120deg, #281347, #56308a 62%, #8e6bd0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding: 9px 15px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 30px;
+    color: #e3d5ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    margin-bottom: 30px;
+}
+
+.hero-label {
+    color: #d7c1ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(42px, 5vw, 66px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d6bfff;
+}
+
+.hero-description {
+    color: #e1d8ed;
+    line-height: 1.8;
+    max-width: 460px;
+    font-size: 14px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+.watch-btn,
+.list-btn {
+    border: none;
+    border-radius: 13px;
+    padding: 14px 23px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.watch-btn {
+    background: white;
+    color: var(--deep-purple);
+}
+
+.watch-btn:hover {
+    background: #e9dcff;
+    transform: translateY(-3px);
+}
+
+.list-btn {
+    background: rgba(255,255,255,0.14);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.list-btn:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+.hero-details {
+    display: flex;
+    gap: 12px;
+    margin-top: 27px;
+    color: #d4c6e7;
+    font-size: 11px;
+}
+
+.hero-poster {
+    width: 245px;
+    min-width: 220px;
+    height: 340px;
+    position: relative;
+    z-index: 2;
+    margin-right: 35px;
+    transform: rotate(4deg);
+}
+
+.hero-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid rgba(255,255,255,0.8);
+    box-shadow: 0 25px 55px rgba(15, 5, 30, 0.4);
+}
+
+.poster-glow {
+    position: absolute;
+    inset: 20px -20px -20px 20px;
+    background: #bda0ff;
+    filter: blur(35px);
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.poster-caption {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    padding: 13px;
+    border-radius: 12px;
+    background: rgba(30, 12, 50, 0.78);
+    backdrop-filter: blur(8px);
+    color: white;
+}
+
+.poster-caption span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #d9c4ff;
+}
+
+.poster-caption h2 {
+    font-family: 'Outfit', sans-serif;
+    margin: 4px 0;
+}
+
+.poster-caption p {
+    font-size: 11px;
+    color: #e4d9f1;
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 30px;
+    top: 25px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 0.95;
+    text-align: right;
+    color: rgba(255,255,255,0.06);
+    letter-spacing: 3px;
+}
+
+/* QUICK CATEGORIES */
+
+.quick-categories {
+    width: min(1180px, 92%);
+    margin: 0 auto 75px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.quick-category {
+    background: white;
+    border: 1px solid #eee8f7;
+    border-radius: 19px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.quick-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(72, 39, 113, 0.1);
+}
+
+.quick-category > span {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: var(--lavender);
+    border-radius: 15px;
+    font-size: 22px;
+}
+
+.quick-category h3 {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.quick-category p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* MOVIE SECTIONS */
+
+.content-section {
+    width: min(1180px, 92%);
+    margin: 0 auto 75px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.section-tag {
+    color: #9871d6;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+}
+
+.section-heading h2,
+.sports-feature h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 32px;
+    letter-spacing: -0.8px;
+}
+
+.section-heading h2 span,
+.sports-feature h2 span {
+    color: var(--purple);
+}
+
+.section-description {
+    margin-top: 7px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.see-all {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+    padding-bottom: 5px;
+}
+
+.movie-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    min-width: 0;
+    overflow: hidden;
+    background: white;
+    border-radius: 19px;
+    border: 1px solid #eee8f7;
+    box-shadow: 0 7px 22px rgba(52, 30, 78, 0.04);
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(52, 30, 78, 0.13);
+}
+
+.movie-card .poster {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    background: #ded1f4;
+    transition: 0.4s;
+}
+
+.movie-card:hover .poster {
+    transform: scale(1.025);
+}
+
+.movie-info {
+    padding: 17px 18px 20px;
+}
+
+.movie-type {
+    display: inline-block;
+    color: #8153c5;
+    background: #f0e8ff;
+    border-radius: 20px;
+    padding: 5px 9px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.movie-info h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 19px;
+    margin: 10px 0 5px;
+}
+
+.movie-info p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.hollywood-section {
+    padding: 45px;
+    background: #f0eaff;
+    border-radius: 30px;
+}
+
+.hollywood-section .movie-card {
+    border-color: #e5daf6;
+}
+
+/* SPORTS FEATURE */
+
+.sports-feature {
+    width: min(1180px, 92%);
+    margin: 0 auto 75px;
+    padding: 42px 50px;
+    border-radius: 28px;
+    background: linear-gradient(110deg, #e3d5ff, #f5edff);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sports-feature h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.sports-feature p:not(.section-tag) {
+    color: #71627f;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.sports-link {
+    display: inline-block;
+    padding: 12px 20px;
+    color: white;
+    background: var(--deep-purple);
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.sports-symbol {
+    font-size: 90px;
+    padding-right: 45px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #281342;
+    color: white;
+}
+
+.footer .logo {
+    color: white;
+}
+
+.footer p {
+    color: #cbb9df;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.footer .copyright {
+    color: #9986ad;
+    margin-top: 20px;
+}
+
+/* MOVIES PAGE COMPATIBILITY */
+
+.movies-page {
+    width: min(1180px, 92%);
+    margin: 50px auto;
+}
+
+.movies-page h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 38px;
+    color: var(--deep-purple);
+}
+
+.movies-page > p {
+    color: var(--muted);
+    margin: 10px 0 25px;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.category {
+    padding: 10px 18px;
+    border: 1px solid #e4d8f5;
+    background: white;
+    color: var(--deep-purple);
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.category.active,
+.category:hover {
+    background: var(--deep-purple);
+    color: white;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.movie-grid .movie-card {
+    padding-bottom: 15px;
+}
+
+.movie-grid .movie-card h3,
+.movie-grid .movie-card p {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.movie-watch {
+    margin: 12px 15px 0;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    background: var(--purple);
+    font-weight: 700;
+}
+
+.no-results {
+    color: var(--muted);
+    margin: 25px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .hero {
+        padding: 45px 35px;
+    }
+
+    .hero-poster {
+        width: 200px;
+        height: 290px;
+        margin-right: 5px;
+    }
+
+    .quick-categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+        padding: 35px 25px;
+    }
+
+    .hero-poster {
+        align-self: center;
+        width: 190px;
+        height: 270px;
+        margin: 0;
+    }
+
+    .hero-decoration {
+        font-size: 30px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .quick-categories {
+        gap: 10px;
+    }
+
+    .quick-category {
+        padding: 14px 10px;
+        gap: 9px;
+    }
+
+    .quick-category > span {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .movie-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .movie-card .poster {
+        height: 220px;
+    }
+
+    .movie-info {
+        padding: 12px;
+    }
+
+    .movie-info h3 {
+        font-size: 16px;
+    }
+
+    .hollywood-section {
+        padding: 25px 15px;
+    }
+
+    .sports-feature {
+        padding: 30px 25px;
+    }
+
+    .sports-symbol {
+        font-size: 55px;
+        padding: 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .quick-categories {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .movie-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .movie-grid .poster {
+        height: 190px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .see-all {
+        font-size: 11px;
+    }
+}

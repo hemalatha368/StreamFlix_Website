@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Movies | StreamFlix</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="/" class="logo">stream<span>flix.</span></a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/movies" class="active">Movies</a>
+            <a href="/shows">Shows</a>
+            <a href="/sports">Sports</a>
+        </div>
+
+        <div class="nav-actions">
+            <button class="search-btn" aria-label="Search">⌕</button>
+            <a href="/login" class="login-btn">Sign In</a>
+        </div>
+    </nav>
+
+    <!-- MOVIE HERO -->
+    <section class="movies-hero">
+        <div>
+            <p class="section-tag">YOUR NEXT FAVOURITE STARTS HERE</p>
+            <h1>Discover your<br><span>next story.</span></h1>
+            <p>Explore a collection of action, drama, comedy and unforgettable adventures.</p>
+        </div>
+
+        <div class="movies-hero-art">
+            <span>🎬</span>
+            <span>✨</span>
+            <span>🍿</span>
+        </div>
+    </section>
+
+    <!-- MOVIES CONTENT -->
+    <main class="movies-page">
+
+        <div class="movie-page-heading">
+            <div>
+                <p class="section-tag">THE STREAMFLIX COLLECTION</p>
+                <h2>Explore Movies</h2>
+                <p>Find something amazing to watch today.</p>
+            </div>
+            <span class="collection-count">09 MOVIES</span>
+        </div>
+
+        <!-- CATEGORY FILTERS -->
+        <div class="categories">
+            <button class="category active" data-category="All">All Movies</button>
+            <button class="category" data-category="Action">Action</button>
+            <button class="category" data-category="Comedy">Comedy</button>
+            <button class="category" data-category="Drama">Drama</button>
+            <button class="category" data-category="Sci-Fi">Sci-Fi</button>
+            <button class="category" data-category="Thriller">Thriller</button>
+            <button class="category" data-category="Adventure">Adventure</button>
+        </div>
+
+        <!-- MOVIE GRID -->
+        <div class="movie-grid">
+
+            <article class="movie-card" data-category="Action">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/leo.jpg') }}"
+                     alt="Leo movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">ACTION</span>
+                    <h3>Leo</h3>
+                    <p>⭐ 4.5 · Tamil</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Thriller">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/vikram.jpg') }}"
+                     alt="Vikram movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">THRILLER</span>
+                    <h3>Vikram</h3>
+                    <p>⭐ 4.7 · Tamil</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Sci-Fi">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/interstellar.jpg') }}"
+                     alt="Interstellar movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">SCI-FI</span>
+                    <h3>Interstellar</h3>
+                    <p>⭐ 4.6 · English</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Drama">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/jailer.jpg') }}"
+                     alt="Jailer movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">DRAMA</span>
+                    <h3>Jailer</h3>
+                    <p>⭐ 4.3 · Tamil</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Action">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/spiderman.jpg') }}"
+                     alt="Spider-Man movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">ACTION</span>
+                    <h3>Spider-Man</h3>
+                    <p>⭐ 4.8 · English</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Adventure">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/dune.jpg') }}"
+                     alt="Dune movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">ADVENTURE</span>
+                    <h3>Dune</h3>
+                    <p>⭐ 4.2 · English</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Sci-Fi">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/interstellar.jpg') }}"
+                     alt="Interstellar movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">SCI-FI</span>
+                    <h3>Beyond Space</h3>
+                    <p>⭐ 4.6 · English</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Thriller">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/leo.jpg') }}"
+                     alt="Thriller movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">THRILLER</span>
+                    <h3>Secret Mission</h3>
+                    <p>⭐ 4.4 · Tamil</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+            <article class="movie-card" data-category="Comedy">
+                <img class="poster"
+                     src="{{ url_for('static', filename='images/posters/jailer.jpg') }}"
+                     alt="Comedy movie poster">
+                <div class="movie-info">
+                    <span class="movie-type">COMEDY</span>
+                    <h3>Funny Days</h3>
+                    <p>⭐ 4.3 · Tamil</p>
+                    <button class="movie-watch">▶ Watch Now</button>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="no-results" style="display:none;">
+            No movies found! Try another category.
+        </p>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="/" class="logo">stream<span>flix.</span></a>
+        <p>Your stories. Your screen. Your StreamFlix.</p>
+        <p class="copyright">© 2026 StreamFlix. Student project demo.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
